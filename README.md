@@ -59,3 +59,6 @@ The Streamlit app allows users to:
 - Visualize historical sales
 
 - Forecast future sales with confidence intervals
+
+### Live:
+https://j37bmwbl9ujdtfqjnafjzk.streamlit.app/
